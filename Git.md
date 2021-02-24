@@ -19,7 +19,9 @@ Commit the files that you've staged in your local repository.
 
 At the top of your GitHub repository's Quick Setup page and copy the remote repository URL.
 
+
 In Terminal, add the URL for the remote repository where your local repository will be pushed.
+	$ git branch -M main
 	$ git remote add origin  <REMOTE_URL> 
 	# Sets the new remote
 	$ git remote -v
