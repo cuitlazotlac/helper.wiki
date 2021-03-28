@@ -3,3 +3,6 @@
 
 ## Run the environment
 `source mypython/bin/activate`
+
+## Deactivate the environment
+`deactivate`
